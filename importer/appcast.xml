@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.42</title>
+      <sparkle:version>0.3.42</sparkle:version>
+      <description>At login Bad MxFer is just its menu bar icon: the window only opens when you open it.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.42.bmxupd" length="841176" type="application/octet-stream" sparkle:edSignature="wItGfJ1hjpuHf3lGCU+gZuLyJ8iD2QoqS72tZ2Z0c3kewr2mD7IHxarzylYjRgCS/JpzzrGjtzcIbuJx8TnKAA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.41</title>
       <sparkle:version>0.3.41</sparkle:version>
       <description>Importers you add show on the main window, each with an on/off switch and a settings button; their settings open under them in Settings &gt; Importers. An importer can declare its own settings (see the guide).</description>

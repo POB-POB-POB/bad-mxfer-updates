@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.42</title>
+      <sparkle:version>0.3.42</sparkle:version>
+      <description>At login Bad MxFer is just its menu bar icon: the window only opens when you open it.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.42.bmxupd" length="860677" type="application/octet-stream" sparkle:edSignature="mmeGoQEmqPxjRpiO26tNWypUgoLWfSKfJHWV1zcgQIPpNT5jEu1PbQQMLu2rYItttjgUN0sXdGRn2KAwM1LlDA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.41</title>
       <sparkle:version>0.3.41</sparkle:version>
       <description>Importers you add show on the main window under &#x27;Also comes in from&#x27;, each with an on/off switch and a settings button. Settings &gt; Importers: each importer&#x27;s settings open right under it (YouTube sign-in, Spotify keys, and any settings your own importers have).</description>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.33</sparkle:version>
       <description>Shows the Avid project&#x27;s frame rate and frame size in Settings, and holds an import when the project&#x27;s frame rate doesn&#x27;t match Bad MxFer&#x27;s. Settings changes now always save, even if Bad MxFer restarted while the window was open.</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.33.bmxupd" length="826332" type="application/octet-stream" sparkle:edSignature="CssdW5dAPRh8UOt9GDb196CN21/J3/84KQQL4onES4iw14IPfhAPe8+qQ/KuT3nm6kFCBGdxNCXhFr2VLzj4Cg=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.32</title>
-      <sparkle:version>0.3.32</sparkle:version>
-      <description>Clips show your Avid project&#x27;s name instead of &#x27;Bad MxFer&#x27;.</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.32.bmxupd" length="820468" type="application/octet-stream" sparkle:edSignature="yUIVN2ZpmS5svFkMCKMqxgGLntiFG06K+Fn9avPlyV7PRawObI7ARudjSHnSnrmI0L5j2eVusMT/NLE9ZswrCQ=="/>
     </item>
   </channel>
 </rss>
