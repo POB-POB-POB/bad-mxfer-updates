@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.79</title>
+      <sparkle:version>2.1.79</sparkle:version>
+      <description>The queue is one list (Queued, Running, Done) kept on Running, and each job says which Mac it runs on. Notifications moved to Settings: sound, Mac notification, pop-up or email when an export finishes or fails, here or on another Mac, with a test button. Open folder and Show bin for jobs done on other Macs. A Mac won&#x27;t take a job whose unrendered effects need a plug-in it hasn&#x27;t got licensed (no more red X exports). Show ignored notes works with no timelines loaded.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.79.pobupd" length="1436259" type="application/octet-stream" encrypted="1" sparkle:edSignature="awMSWXXc3rUOHt5nkHquB3jApQpFvEutRhhA/nLKlhD8cZPik6/xYaDDUeTFke6pwlX/qh0Dsf41BsB1fyScDw=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.78</title>
       <sparkle:version>2.1.78</sparkle:version>
       <description>Keyframes on the effect notes: each effect on its own line with kf numbers and frame offsets; on a keyframe&#x27;s frame its kf turns red and a red dot shows top right. Finder only opens for exports you start here (not sent jobs, tests or mid-queue). Stopped exports close their bins. Unsticks a jammed System Events. Export settings sent with jobs: a same-name setting with different contents is flagged, and a settings file to load is written. The effect notes no longer run off the top of the frame.</description>
@@ -71,13 +79,6 @@
       <description>Warns when a timeline has unrendered effects whose plug-in isn&#x27;t installed or isn&#x27;t licensed on the Mac that exports it (Boris FX Continuum without a licence draws a big red X): in the queue&#x27;s things to check, when you press Turnover, and next to each Mac in the shared queue.</description>
       <minKit>2</minKit>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.68.pobupd" length="1406784" type="application/octet-stream" encrypted="1" sparkle:edSignature="ygV6D9Bj003GN+uAbHvGTd1SEgQMxJ+dtuwBMGtlrG7usEZgFE2znXKlY2hG/faBBisvWgzql7hPzLzEj1ICAQ=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.67</title>
-      <sparkle:version>2.1.67</sparkle:version>
-      <description>An × in the name and spoiler drop-downs takes one you don&#x27;t want any more off the list. Also from 2.1.65-2.1.66: spoiler lines remembered, drag a bin onto the window on Intel Macs, export settings fitted to the Mac again.</description>
-      <minKit>2</minKit>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.67.pobupd" length="1403942" type="application/octet-stream" encrypted="1" sparkle:edSignature="XEMrmEF5nJot3VtbCgMYk8F+Kf3PYuuW1VAO7vIVxH+wPTjp1XJge1Zb1C8Mm7vkjbg9s5jg4oHYLg/oJROMAA=="/>
     </item>
   </channel>
 </rss>
