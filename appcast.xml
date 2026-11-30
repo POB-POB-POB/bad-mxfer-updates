@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.44</title>
+      <sparkle:version>0.3.44</sparkle:version>
+      <description>Video MXF files now start with the date (e.g. 261130_LEADER_...), so they sort by day in Finder. Files with no artist no longer have Unknown in their MXF names.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.44.bmxupd" length="863654" type="application/octet-stream" sparkle:edSignature="Eut4zn2WL3PV9DUMrNgedaEiL2sLHUz43+gT+jYYIQcDpMI3RTdIgoZjBdHXYgHyc/OePLVxo+DJ8rTmB/dABA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.43</title>
       <sparkle:version>0.3.43</sparkle:version>
       <description>Your own videos with no tags (leaders, VFX shots and so on) keep their file names: no more &#x27;01 ... - Unknown&#x27;. Their bin is named after the folder you dropped, or what the file names share (e.g. LEADER_FAL_301r1), instead of &#x27;Music &lt;date&gt;&#x27;, and their media folder has no &#x27;Unknown&#x27;. They stay off the music list. New in Out &gt; Bins: a Video folder for those bins (blank = same as music).</description>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.35</sparkle:version>
       <description>Brings Media Composer to the front as soon as an import&#x27;s media is in, so Avid indexes it straight away (switch in Settings).</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.35.bmxupd" length="827146" type="application/octet-stream" sparkle:edSignature="so7RtoZ34cVXjErpVZEDqNO8Cip4iA5SbjGiJmGOc9u+tJ1ONovmM5EVQIKMx8iRePbPUorbIaZDBi8YtGJuCA=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.34</title>
-      <sparkle:version>0.3.34</sparkle:version>
-      <description>The self test now passes: it checks local videos keep every frame (for conform) instead of expecting them converted to the project rate.</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.34.bmxupd" length="826676" type="application/octet-stream" sparkle:edSignature="3FKKb6E1j5uxRMsesYmCzlBnQNs+2kLgkfSk6OtaVDZjmNxAlW/HR5ObSB33qftx47Ly2MqTP8qmM7Nv1WSuDw=="/>
     </item>
   </channel>
 </rss>
