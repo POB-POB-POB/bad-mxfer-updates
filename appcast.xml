@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.43</title>
+      <sparkle:version>0.3.43</sparkle:version>
+      <description>Your own videos with no tags (leaders, VFX shots and so on) keep their file names: no more &#x27;01 ... - Unknown&#x27;. Their bin is named after the folder you dropped, or what the file names share (e.g. LEADER_FAL_301r1), instead of &#x27;Music &lt;date&gt;&#x27;, and their media folder has no &#x27;Unknown&#x27;. They stay off the music list. New in Out &gt; Bins: a Video folder for those bins (blank = same as music).</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.43.bmxupd" length="863472" type="application/octet-stream" sparkle:edSignature="4KXqPpmBMNUyXUkpGJTTzW6u11FnhC/yds/MbztEtWEX1/svmKfJ4e20/SULnMUdjBhgHKn9tQz7nGyFzpg3AQ=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.42</title>
       <sparkle:version>0.3.42</sparkle:version>
       <description>At login Bad MxFer is just its menu bar icon: the window only opens when you open it.</description>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.34</sparkle:version>
       <description>The self test now passes: it checks local videos keep every frame (for conform) instead of expecting them converted to the project rate.</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.34.bmxupd" length="826676" type="application/octet-stream" sparkle:edSignature="3FKKb6E1j5uxRMsesYmCzlBnQNs+2kLgkfSk6OtaVDZjmNxAlW/HR5ObSB33qftx47Ly2MqTP8qmM7Nv1WSuDw=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.33</title>
-      <sparkle:version>0.3.33</sparkle:version>
-      <description>Shows the Avid project&#x27;s frame rate and frame size in Settings, and holds an import when the project&#x27;s frame rate doesn&#x27;t match Bad MxFer&#x27;s. Settings changes now always save, even if Bad MxFer restarted while the window was open.</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.33.bmxupd" length="826332" type="application/octet-stream" sparkle:edSignature="CssdW5dAPRh8UOt9GDb196CN21/J3/84KQQL4onES4iw14IPfhAPe8+qQ/KuT3nm6kFCBGdxNCXhFr2VLzj4Cg=="/>
     </item>
   </channel>
 </rss>

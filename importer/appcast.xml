@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.43</title>
+      <sparkle:version>0.3.43</sparkle:version>
+      <description>Your own videos with no tags (leaders, VFX shots and so on) keep their file names: no more &#x27;01 ... - Unknown&#x27;. Their bin is named after the folder you dropped, or what the file names share (e.g. LEADER_FAL_301r1), instead of &#x27;Music &lt;date&gt;&#x27;, and their media folder has no &#x27;Unknown&#x27;. They stay off the music list. New in Out &gt; Bins: a Video folder for those bins (blank = same as music).</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.43.bmxupd" length="842114" type="application/octet-stream" sparkle:edSignature="9OLtsHDUYr3zCv15bBi6Ri3bVf3xfV6xgo12dRttEaBW79mM+OnnRELUTkA5wKX0F8dEOXrU5XjPmVt8qCVqBA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.42</title>
       <sparkle:version>0.3.42</sparkle:version>
       <description>At login Bad MxFer is just its menu bar icon: the window only opens when you open it.</description>
