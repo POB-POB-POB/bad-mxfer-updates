@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.46</title>
+      <sparkle:version>0.3.46</sparkle:version>
+      <description>Stop and Pause now act within a second, even mid-download or mid-transcode. Pausing keeps the job: tracks already done stay done and the rest are done on Resume, into the same bin (before, the rest were dropped). The progress shows each step with its own count: Download 3/6, Transcode 2/6, Wrap MXF 1/6, Copy to drive. Media folder numbers are now counted across every drive, so the same number is never used twice.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.46.bmxupd" length="875157" type="application/octet-stream" sparkle:edSignature="jGC8bpE9K9ew6MfITpXhWZ9kUzFu1uwV0kwZiPyRFFjEGHFD2fv9cQZWNHlB9mcp/DwTVNQyOBZ4uofcls2/Bg=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.44</title>
       <sparkle:version>0.3.44</sparkle:version>
       <description>Video MXF files now start with the date (e.g. 261130_LEADER_...), so they sort by day in Finder. Files with no artist no longer have Unknown in their MXF names.</description>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.36</sparkle:version>
       <description>A step-by-step progress bar with a heartbeat, and a Stop button for the running import. Sign in to YouTube inside Bad MxFer, so downloads YouTube refuses try again as you. Retry on failed links; &#x27;just this track or the whole playlist?&#x27;; image sequences; and a choice for videos at another frame rate (every frame, own rate, or convert).</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.36.bmxupd" length="836942" type="application/octet-stream" sparkle:edSignature="lJO5sxsALPrwrSQNkaZuLzP4ltSyHslDjZp2c8sbRf6p/9OudwczQLHZ0739i7uuXpc/WybPrp1WNbxsIPCEBQ=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.35</title>
-      <sparkle:version>0.3.35</sparkle:version>
-      <description>Brings Media Composer to the front as soon as an import&#x27;s media is in, so Avid indexes it straight away (switch in Settings).</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.35.bmxupd" length="827146" type="application/octet-stream" sparkle:edSignature="so7RtoZ34cVXjErpVZEDqNO8Cip4iA5SbjGiJmGOc9u+tJ1ONovmM5EVQIKMx8iRePbPUorbIaZDBi8YtGJuCA=="/>
     </item>
   </channel>
 </rss>

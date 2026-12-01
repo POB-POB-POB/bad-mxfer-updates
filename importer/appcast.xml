@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.46</title>
+      <sparkle:version>0.3.46</sparkle:version>
+      <description>Stop and Pause now act within a second, even mid-download or mid-transcode. Pausing keeps the job: tracks already done stay done and the rest are done on Resume, into the same bin (before, the rest were dropped). The progress shows each step with its own count: Download 3/6, Transcode 2/6, Wrap MXF 1/6, Copy to drive. Media folder numbers are now counted across every drive, so the same number is never used twice.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.46.bmxupd" length="846459" type="application/octet-stream" sparkle:edSignature="CTtS4bCESBa4S8hugZHhRDNOb4Hu9DpRLpyhOQm+l9JN730Ne/cOSxEwmDapQZ62bKXOO+sIwEAOi7qcRgchAA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.44</title>
       <sparkle:version>0.3.44</sparkle:version>
       <description>Video MXF files now start with the date (e.g. 261130_LEADER_...), so they sort by day in Finder. Files with no artist no longer have Unknown in their MXF names.</description>
