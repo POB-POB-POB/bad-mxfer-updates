@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.80</title>
+      <sparkle:version>2.1.80</sparkle:version>
+      <description>Fill in the leader: on a timeline with Make Leader leaders, the export&#x27;s slate gets Episode - Reel, Version, Date submitted, Submitted for, TRT and Export name in white Archivo Expanded, and the LFOA flash gets its timecode in the label&#x27;s own font. The frames are AMA-linked (kept in 03. Turnovers/LEADER DETAILS) and edited onto a LEADER DETAILS track above the leader in the SPLITS copy, so the bin records what went out. The burn-in and watermark are kept off the head and tail leaders. Modules: Settings &gt; Modules switches each module on or off.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.80.pobupd" length="1828575" type="application/octet-stream" encrypted="1" sparkle:edSignature="9cvWBwZmDXklI+iJoF7bkuMWFAYMHPmf6olXJW8FAekA4sCfATHi/n8jKK6kcRuoymw0gT56N6Ghpv+ysycfBQ=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.79</title>
       <sparkle:version>2.1.79</sparkle:version>
       <description>The queue is one list (Queued, Running, Done) kept on Running, and each job says which Mac it runs on. Notifications moved to Settings: sound, Mac notification, pop-up or email when an export finishes or fails, here or on another Mac, with a test button. Open folder and Show bin for jobs done on other Macs. A Mac won&#x27;t take a job whose unrendered effects need a plug-in it hasn&#x27;t got licensed (no more red X exports). Show ignored notes works with no timelines loaded.</description>
@@ -72,13 +80,6 @@
       <description>One Click Turnover (was Stem Splitter): the new name; Export on Other Macs (was Another Mac) comes with the app&#x27;s licence - no add-on; a licence works on one Mac only (licences handed out before 26 Nov carry on working).</description>
       <minKit>2</minKit>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.69.pobupd" length="1406887" type="application/octet-stream" encrypted="1" sparkle:edSignature="KyvjMO8cjBjunmjAt4hGdn9Fx1yKUG8Y9oJDSBGTmw0UNFCRAVCRcQvgwGgCIQZtaiYwI/pub4uX9MURDgR3Ag=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.68</title>
-      <sparkle:version>2.1.68</sparkle:version>
-      <description>Warns when a timeline has unrendered effects whose plug-in isn&#x27;t installed or isn&#x27;t licensed on the Mac that exports it (Boris FX Continuum without a licence draws a big red X): in the queue&#x27;s things to check, when you press Turnover, and next to each Mac in the shared queue.</description>
-      <minKit>2</minKit>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.68.pobupd" length="1406784" type="application/octet-stream" encrypted="1" sparkle:edSignature="ygV6D9Bj003GN+uAbHvGTd1SEgQMxJ+dtuwBMGtlrG7usEZgFE2znXKlY2hG/faBBisvWgzql7hPzLzEj1ICAQ=="/>
     </item>
   </channel>
 </rss>
