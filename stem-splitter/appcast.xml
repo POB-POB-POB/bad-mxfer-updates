@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.81</title>
+      <sparkle:version>2.1.81</sparkle:version>
+      <description>Turnover naming: tick reels and go - one bin for all reels, named per turnover type (Music TO: FAL_301r3_V38_YYMMDD in YYMMDD_MusicTO_301). Leaders re-lettered in Titling Gothic, slate and LFOA details as SubCaps. Leader tick per reel. Stop now cancels the export and closes the bin. Queue sits beside the settings on a wide window; long names wrap.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.81.pobupd" length="1846169" type="application/octet-stream" encrypted="1" sparkle:edSignature="5Nma/qhb0VfDeEBUcOFZFCqx4yMduiVz6R/GY6V71MmWG0rivq3dBiZfOr4GZGPBosiZcypnTgBapwjj54vnBQ=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.80</title>
       <sparkle:version>2.1.80</sparkle:version>
       <description>Fill in the leader: on a timeline with Make Leader leaders, the export&#x27;s slate gets Episode - Reel, Version, Date submitted, Submitted for, TRT and Export name in white Archivo Expanded, and the LFOA flash gets its timecode in the label&#x27;s own font. The frames are AMA-linked (kept in 03. Turnovers/LEADER DETAILS) and edited onto a LEADER DETAILS track above the leader in the SPLITS copy, so the bin records what went out. The burn-in and watermark are kept off the head and tail leaders. Modules: Settings &gt; Modules switches each module on or off.</description>
@@ -73,13 +81,6 @@
       <minKit>2</minKit>
       <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.70.pobupd" length="1407680" type="application/octet-stream" encrypted="1" sparkle:edSignature="qhEJ9LaPFThxin0bjTYB9HycR4EtXsUDwtsqRLS/WJte/5uYvTNwQ3C9kJtDXIC0zWEqTHSJBzq3YeABrZD9Bg=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.69</title>
-      <sparkle:version>2.1.69</sparkle:version>
-      <description>One Click Turnover (was Stem Splitter): the new name; Export on Other Macs (was Another Mac) comes with the app&#x27;s licence - no add-on; a licence works on one Mac only (licences handed out before 26 Nov carry on working).</description>
-      <minKit>2</minKit>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.69.pobupd" length="1406887" type="application/octet-stream" encrypted="1" sparkle:edSignature="KyvjMO8cjBjunmjAt4hGdn9Fx1yKUG8Y9oJDSBGTmw0UNFCRAVCRcQvgwGgCIQZtaiYwI/pub4uX9MURDgR3Ag=="/>
     </item>
   </channel>
 </rss>
