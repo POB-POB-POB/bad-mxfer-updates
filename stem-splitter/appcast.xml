@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.85</title>
+      <sparkle:version>2.1.85</sparkle:version>
+      <description>Updates can install themselves when nothing is running (Settings › Updates, off unless you turn it on); new versions are test-started first. Music TO now names its timelines and bin by default and makes its own embedded music AAF. Fixed: names typed in Edit could vanish; a working export Mac&#x27;s job could be handed to another Mac. The burn-in preview shows the name too; the export-setting list is easier to read and no longer jumps to the top. Settings button moved to the bottom left.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.85.pobupd" length="1860424" type="application/octet-stream" encrypted="1" sparkle:edSignature="EHHz46R4HBKj/EcYK8gN5wvPXz7UkCPR6axiBlKB/hLV2lkFhx9q3wPY+5NDzy70LuzEP1J3a/ztmS/dMD2mDw=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.83</title>
       <sparkle:version>2.1.83</sparkle:version>
       <description>After each export, every Boris (and other plug-in) shot is checked for the big red X a plug-in draws when it can&#x27;t render; any found are listed with their timecode. Export Macs now report what they&#x27;re doing every 30 s (file being written, MB so far, minutes in), and the sending Mac shows when it last heard from them.</description>
@@ -73,14 +81,6 @@
       <minKit>2</minKit>
       <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.73.pobupd" length="1414980" type="application/octet-stream" encrypted="1" sparkle:edSignature="Fifzlqxj0V51RaZ2x4Syf3X9CnW+V+K7wWHASoMZqb6QbIOGjoAnVjjU17E5lYiKVC9CJu5KFdwifUzV846bBA=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.72</title>
-      <sparkle:version>2.1.72</sparkle:version>
-      <description>Each Mac in the shared queue is green, orange or red for this project&#x27;s plug-ins (Boris, RX and other audio plug-ins), Media Composer, permissions and ffmpeg - click it to see what it needs. Run again / Retry redo only the parts that failed. This Mac in the Send menu. Notifications with the app&#x27;s own icon. Media Composer is shown before each export (a hidden one stopped it). Old Macs can be taken off the list.</description>
-      <minKit>2</minKit>
-      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.72.pobupd" length="1414729" type="application/octet-stream" encrypted="1" sparkle:edSignature="Ra3E/h14SlKKT4mEtubAP8G0xLVtt5/RSqjpP8gj50cdHGKuFb4uQTyQBlszQZYc3EEgn8ALpOYWPvhJlFRpCQ=="/>
     </item>
   </channel>
 </rss>
