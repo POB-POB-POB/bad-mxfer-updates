@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.83</title>
+      <sparkle:version>2.1.83</sparkle:version>
+      <description>After each export, every Boris (and other plug-in) shot is checked for the big red X a plug-in draws when it can&#x27;t render; any found are listed with their timecode. Export Macs now report what they&#x27;re doing every 30 s (file being written, MB so far, minutes in), and the sending Mac shows when it last heard from them.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.83.pobupd" length="1855574" type="application/octet-stream" encrypted="1" sparkle:edSignature="8miHJCFtS4jRAP0Bsop+3Aqu7PmNc0QNgjvYSXll/mYbyBjNvVHOeE7G+gJA8Dyo2N/h/fT2GltOXaQaQeRHAw=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.82</title>
       <sparkle:version>2.1.82</sparkle:version>
       <description>Several bins as one batch: drag or ⌘-pick every reel bin of an episode, each reel&#x27;s newest version is ticked and older versions fold away, one turnover bin and export folder for them all. Bins read much faster (only the versions you&#x27;ll use). The Names boxes in Edit can be typed in again. An export that hits an error now stops and says why instead of looking stuck.</description>
@@ -73,14 +81,6 @@
       <minKit>2</minKit>
       <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.72.pobupd" length="1414729" type="application/octet-stream" encrypted="1" sparkle:edSignature="Ra3E/h14SlKKT4mEtubAP8G0xLVtt5/RSqjpP8gj50cdHGKuFb4uQTyQBlszQZYc3EEgn8ALpOYWPvhJlFRpCQ=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.71</title>
-      <sparkle:version>2.1.71</sparkle:version>
-      <description>Jobs on other Macs show the same step breakdown on your Mac. A failed job comes back to you to choose where to run it again (no automatic pass-on). The queue shows more or less as you drag it taller or shorter. Clear completed takes failed jobs off too. Boris FX subscriptions count as licensed. No flashing &#x27;still exporting&#x27; note.</description>
-      <minKit>2</minKit>
-      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.71.pobupd" length="1409549" type="application/octet-stream" encrypted="1" sparkle:edSignature="D7o8XP4AOaQN/yGdjS3Ri2cV/axNw5mz47uv+0dSm2wGP1nAJULgN15JFTSxQ+OE9fZZrAkwAmuOTzpi8vKuBg=="/>
     </item>
   </channel>
 </rss>
