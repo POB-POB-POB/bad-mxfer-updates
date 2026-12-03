@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.86</title>
+      <sparkle:version>2.1.86</sparkle:version>
+      <description>Settings is now a bar at the bottom left (cog, version, update ready). The timeline and bin name boxes in Edit show the names they&#x27;ll make as you type, with the bin&#x27;s folder and the export folder.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.86.pobupd" length="1862233" type="application/octet-stream" encrypted="1" sparkle:edSignature="x9uOkO6JKchQEpEaejuUFZTuO9pFuWk2y7x05EEYNy9917L1/OaJZ5xjDyPL3EPqxwJ8WUGo2yB7WC53oledDQ=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.85</title>
       <sparkle:version>2.1.85</sparkle:version>
       <description>Updates can install themselves when nothing is running (Settings › Updates, off unless you turn it on); new versions are test-started first. Music TO now names its timelines and bin by default and makes its own embedded music AAF. Fixed: names typed in Edit could vanish; a working export Mac&#x27;s job could be handed to another Mac. The burn-in preview shows the name too; the export-setting list is easier to read and no longer jumps to the top. Settings button moved to the bottom left.</description>
@@ -73,14 +81,6 @@
       <minKit>2</minKit>
       <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.76.pobupd" length="1418202" type="application/octet-stream" encrypted="1" sparkle:edSignature="fEuEQ7xYZSzLuUubKyFvZuWyUDlkooN1I+mSq/2xrh2Qn7RPXhH19wdPae8wShsmXiiycrTpsWVBnIoRWI30AQ=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.73</title>
-      <sparkle:version>2.1.73</sparkle:version>
-      <description>A Mac&#x27;s light only turns red for what every export needs (real-time track effects like RX Voice De-noise, Media Composer, Accessibility, ffmpeg). Unrendered Boris is a warning on the job for that timeline, not on the Mac. A Mac on an older version shows orange until it&#x27;s updated.</description>
-      <minKit>2</minKit>
-      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.73.pobupd" length="1414980" type="application/octet-stream" encrypted="1" sparkle:edSignature="Fifzlqxj0V51RaZ2x4Syf3X9CnW+V+K7wWHASoMZqb6QbIOGjoAnVjjU17E5lYiKVC9CJu5KFdwifUzV846bBA=="/>
     </item>
   </channel>
 </rss>
