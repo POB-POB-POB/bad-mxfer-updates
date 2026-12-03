@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.82</title>
+      <sparkle:version>2.1.82</sparkle:version>
+      <description>Several bins as one batch: drag or ⌘-pick every reel bin of an episode, each reel&#x27;s newest version is ticked and older versions fold away, one turnover bin and export folder for them all. Bins read much faster (only the versions you&#x27;ll use). The Names boxes in Edit can be typed in again. An export that hits an error now stops and says why instead of looking stuck.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.82.pobupd" length="1851771" type="application/octet-stream" encrypted="1" sparkle:edSignature="Yow3ZYAYSgxUGa8fIovSmUilvRh7VeST+90uB3Xth8y/YFbMvI/31Xa0li9CDyZAd5KeQYSU/GohUSw6TzW7Cg=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.81</title>
       <sparkle:version>2.1.81</sparkle:version>
       <description>Turnover naming: tick reels and go - one bin for all reels, named per turnover type (Music TO: FAL_301r3_V38_YYMMDD in YYMMDD_MusicTO_301). Leaders re-lettered in Titling Gothic, slate and LFOA details as SubCaps. Leader tick per reel. Stop now cancels the export and closes the bin. Queue sits beside the settings on a wide window; long names wrap.</description>
@@ -73,14 +81,6 @@
       <minKit>2</minKit>
       <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.71.pobupd" length="1409549" type="application/octet-stream" encrypted="1" sparkle:edSignature="D7o8XP4AOaQN/yGdjS3Ri2cV/axNw5mz47uv+0dSm2wGP1nAJULgN15JFTSxQ+OE9fZZrAkwAmuOTzpi8vKuBg=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.70</title>
-      <sparkle:version>2.1.70</sparkle:version>
-      <description>Dragging a bin onto the window works again. Exports on Macs without ffmpeg (the Intel Mac) get it with this update and keep it across later updates.</description>
-      <minKit>2</minKit>
-      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.70.pobupd" length="1407680" type="application/octet-stream" encrypted="1" sparkle:edSignature="qhEJ9LaPFThxin0bjTYB9HycR4EtXsUDwtsqRLS/WJte/5uYvTNwQ3C9kJtDXIC0zWEqTHSJBzq3YeABrZD9Bg=="/>
     </item>
   </channel>
 </rss>
