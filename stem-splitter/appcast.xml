@@ -3,6 +3,14 @@
   <channel>
     <title>Stem Splitter</title>
     <item>
+      <title>Stem Splitter 2.1.89</title>
+      <sparkle:version>2.1.89</sparkle:version>
+      <description>No more request to view the screen: Media Composer&#x27;s error boxes are read from its own log instead.</description>
+      <minKit>2</minKit>
+      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.89.pobupd" length="1864707" type="application/octet-stream" encrypted="1" sparkle:edSignature="HW/r6vUz56/nZK5MQqAFkUkQP8d32EuAJtoWpJy0ENnL2UaixYgPVbDIjCKQjaenBNeBbKSC57lZY/TZXeCzDA=="/>
+    </item>
+    <item>
       <title>Stem Splitter 2.1.88</title>
       <sparkle:version>2.1.88</sparkle:version>
       <description>Check my setup loads tidily and never hangs: a check that gets no answer says which one. Send logs now includes a snapshot of what the app is waiting on.</description>
@@ -73,14 +81,6 @@
       <minKit>2</minKit>
       <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.79.pobupd" length="1436259" type="application/octet-stream" encrypted="1" sparkle:edSignature="awMSWXXc3rUOHt5nkHquB3jApQpFvEutRhhA/nLKlhD8cZPik6/xYaDDUeTFke6pwlX/qh0Dsf41BsB1fyScDw=="/>
-    </item>
-    <item>
-      <title>Stem Splitter 2.1.78</title>
-      <sparkle:version>2.1.78</sparkle:version>
-      <description>Keyframes on the effect notes: each effect on its own line with kf numbers and frame offsets; on a keyframe&#x27;s frame its kf turns red and a red dot shows top right. Finder only opens for exports you start here (not sent jobs, tests or mid-queue). Stopped exports close their bins. Unsticks a jammed System Events. Export settings sent with jobs: a same-name setting with different contents is flagged, and a settings file to load is written. The effect notes no longer run off the top of the frame.</description>
-      <minKit>2</minKit>
-      <tools version="1" url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/tools/StemSplitter-tools-1.pobtools.p1" length="42252719" encrypted="1" sparkle:edSignature="uvepXouyI4Z7e5xTTg6vJ1tB8b9/5da9JGJcJEFGCRLYgkFB41K+zk2X7VNsJFTcZYaxP6p7T836aH79574GBw=="/>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/stem-splitter/StemSplitter-2.1.78.pobupd" length="1433025" type="application/octet-stream" encrypted="1" sparkle:edSignature="Hpu6h2j4e2G5vR3tybmX9S35s0iwIu+cPn32nhKpSBXjbeUztEEHgIl7Nc4hrsqfkRyrZf+oalXV6oZk+npvBg=="/>
     </item>
   </channel>
 </rss>
