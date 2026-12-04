@@ -3,6 +3,13 @@
   <channel>
     <title>Bin Snooper</title>
     <item>
+      <title>Bin Snooper 1.7.27</title>
+      <sparkle:version>1.7.27</sparkle:version>
+      <description>Check my setup: the ticks and crosses line up properly again.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/bin-snooper/BinSnooper-1.7.27.pobupd" length="231959" type="application/octet-stream" encrypted="1" sparkle:edSignature="lXiXv19wmUtKaVzinJv7vXK9A4HYPNDxtrV+kviYDkaKlW5XosGy0BowcuRRq4MZk3UW/wYexE5ACY4ViTMhCg=="/>
+    </item>
+    <item>
       <title>Bin Snooper 1.7.26</title>
       <sparkle:version>1.7.26</sparkle:version>
       <description>MXF folders that haven&#x27;t been locked off now show as a bar under the search box once a week (Hide puts it away for a week). Notifications now show Bin Snooper&#x27;s own name and icon.</description>
@@ -64,13 +71,6 @@
       <description>Shares anonymous usage counts once a week (days used, how many times each job ran, how many failed and the kind of error). Never your name, licence, Mac, files or anything you work on. Turn it off in Something not right? &gt; Share anonymous usage counts.</description>
       <minKit>2</minKit>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/bin-snooper/BinSnooper-1.7.13.pobupd" length="207153" type="application/octet-stream" encrypted="1" sparkle:edSignature="9TY0iJJkYhPZ5jVBibN5ox7QZvvj/Nxi7mVywJcLj1w+8U14R1XLSgdoYy7J5kSDfbWOP7Jp4kncjDorkKjLBg=="/>
-    </item>
-    <item>
-      <title>Bin Snooper 1.7.12</title>
-      <sparkle:version>1.7.12</sparkle:version>
-      <description>Send logs now sends the zip to Pete itself, attached, with a note of what happened - no email app needed. If it can&#x27;t, the email opens and Finder comes to the front with the zip ready to drag on.</description>
-      <minKit>2</minKit>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/bin-snooper/BinSnooper-1.7.12.pobupd" length="205590" type="application/octet-stream" encrypted="1" sparkle:edSignature="hiCoCxQt9qGdunT4MbPvWljcdU2dadRTJzWahUu6FxCCOXvAMYp1wsSs1k9OZAZwF7Z8Bhm+0Ilb5SVaKj+iAQ=="/>
     </item>
   </channel>
 </rss>
