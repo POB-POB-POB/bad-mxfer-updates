@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.54</title>
+      <sparkle:version>0.3.54</sparkle:version>
+      <description>A simpler window, with naming rules you can change (bins default to folder_date_time; clips keep their file name, YouTube/Spotify clips get track, title, artist, album). Clips keep their own frame rate by default. A warning when a tape name and timecode clash with something already imported. Notifications carry Bad MxFer&#x27;s icon. Plainer messages when macOS blocks a USB or network drive.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/BadMxFer-0.3.54.bmxupd" length="3115557" type="application/octet-stream" sparkle:edSignature="CY+tdQH5FEi5WvVt68toWn1z8J6cKdkY6zlGt5VAz+BWu12Q0TS7wAVCXzYUTcyD2NaS5IWciaDbU4sHsmZuDA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.49</title>
       <sparkle:version>0.3.49</sparkle:version>
       <description>Sync maps and AAF export now work in older Media Composer (2021): new bins and sync maps take your project&#x27;s frame rate throughout. Plug-ins wording in the README.</description>
