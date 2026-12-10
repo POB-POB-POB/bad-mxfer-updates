@@ -3,6 +3,13 @@
   <channel>
     <title>LineStringOuter</title>
     <item>
+      <title>LineStringOuter 1.0.1</title>
+      <sparkle:version>1.0.1</sparkle:version>
+      <description>A big loading bar while it builds. Add script and Add scene each remember their own folder. Quick questions first, and they now cover speech not on a line and crew talk. Build bin and script. Easier line moving. New stitched look.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/linestringouter/LineStringOuter-1.0.1.pobupd" length="458203" type="application/octet-stream" encrypted="1" sparkle:edSignature="+BXU5jC4uefNo3OdHY6nY8iHBa9e9MmDlYXwtgbAA7V8Xq6t3QVlNAG1tLlt3dHw68iV3UCTk71op8H/ibsXDA=="/>
+    </item>
+    <item>
       <title>LineStringOuter 1.0.0</title>
       <sparkle:version>1.0.0</sparkle:version>
       <description>First version.</description>
