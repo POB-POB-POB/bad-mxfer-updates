@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>LineStringOuter</title>
+    <item>
+      <title>LineStringOuter 1.0.0</title>
+      <sparkle:version>1.0.0</sparkle:version>
+      <description>First version.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/linestringouter/LineStringOuter-1.0.0.pobupd" length="455212" type="application/octet-stream" encrypted="1" sparkle:edSignature="oHrwXVXP+ToHjqu7uMmb7rga/rWnwo1AY1TfvaMO+QKLoSjCh2XinmZY20hwTpr6dnkKaZyCXSW+0Uq8zViFAg=="/>
+    </item>
+  </channel>
+</rss>
