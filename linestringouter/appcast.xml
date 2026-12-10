@@ -3,6 +3,13 @@
   <channel>
     <title>LineStringOuter</title>
     <item>
+      <title>LineStringOuter 1.0.5</title>
+      <sparkle:version>1.0.5</sparkle:version>
+      <description>Anonymous usage counts once a week (version, days used, bins made), with a switch on the opening page to turn them off.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/linestringouter/LineStringOuter-1.0.5.pobupd" length="459714" type="application/octet-stream" encrypted="1" sparkle:edSignature="24H1FHp0cZ/dzX4VEO+dgdweM+3WkOs+I56BYQCSd/56wOoSVIDzG6ujNk0BI7hZM/zdtAF+RmmIvIhFxrlcAw=="/>
+    </item>
+    <item>
       <title>LineStringOuter 1.0.4</title>
       <sparkle:version>1.0.4</sparkle:version>
       <description>Bug reports are cut right down: your note, the version and the kind of Mac. No scene, line or logs.</description>
