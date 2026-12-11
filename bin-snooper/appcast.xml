@@ -3,6 +3,13 @@
   <channel>
     <title>Bin Snooper</title>
     <item>
+      <title>Bin Snooper 1.7.28</title>
+      <sparkle:version>1.7.28</sparkle:version>
+      <description>The Hide button on the MXF folders bar works again.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/bin-snooper/BinSnooper-1.7.28.pobupd" length="231970" type="application/octet-stream" encrypted="1" sparkle:edSignature="kz9gW0XyoIaGqUEgRetvxVY/vdnokp73NsaW0dt45TRQjUAA3IF2ZG/9KZK1geCygtThAzGB8HYZstO5OSxQDw=="/>
+    </item>
+    <item>
       <title>Bin Snooper 1.7.27</title>
       <sparkle:version>1.7.27</sparkle:version>
       <description>Check my setup: the ticks and crosses line up properly again.</description>
@@ -64,13 +71,6 @@
       <description>Who&#x27;s been in: a list at the bottom of everyone who&#x27;s had a bin open in your projects - pick someone to see which bins, when and for how long. New: &quot;This Mac is offline (air-gapped)&quot; under Something not right? - no update checks, usage counts or logs; licences come as a file made for this Mac.</description>
       <minKit>2</minKit>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/bin-snooper/BinSnooper-1.7.14.pobupd" length="212529" type="application/octet-stream" encrypted="1" sparkle:edSignature="ILyUU26V0QoBYXpi7YhA1/GT52nm2L//U78c0L3+1JpCETyk9NAoET75DCR5SKrCpvCPQN9+zl3FrDVnmtOxBQ=="/>
-    </item>
-    <item>
-      <title>Bin Snooper 1.7.13</title>
-      <sparkle:version>1.7.13</sparkle:version>
-      <description>Shares anonymous usage counts once a week (days used, how many times each job ran, how many failed and the kind of error). Never your name, licence, Mac, files or anything you work on. Turn it off in Something not right? &gt; Share anonymous usage counts.</description>
-      <minKit>2</minKit>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/bin-snooper/BinSnooper-1.7.13.pobupd" length="207153" type="application/octet-stream" encrypted="1" sparkle:edSignature="9TY0iJJkYhPZ5jVBibN5ox7QZvvj/Nxi7mVywJcLj1w+8U14R1XLSgdoYy7J5kSDfbWOP7Jp4kncjDorkKjLBg=="/>
     </item>
   </channel>
 </rss>
