@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.55</title>
+      <sparkle:version>0.3.55</sparkle:version>
+      <description>Stereo music now goes onto stereo tracks in sync maps (before, each side went on its own mono track). Send logs no longer hangs when a drive is slow. Media on drives found more reliably.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.55.bmxupd" length="3079757" type="application/octet-stream" sparkle:edSignature="YYddpUlYWmE89c+CndaAqVIQOk8Vy4WgJhGtM6iOyl5uh4Np4M28fklLq0qK40rbsPlo4VWydgf2VsQAQXhcBA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.54</title>
       <sparkle:version>0.3.54</sparkle:version>
       <description>Fixes the download that wouldn&#x27;t open (0.3.52-0.3.53). Notifications carry Bad MxFer&#x27;s icon, and the window shows in Command-Tab: the update sets both up itself.</description>
