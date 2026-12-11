@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.57</title>
+      <sparkle:version>0.3.57</sparkle:version>
+      <description>A kept Dock icon opens Bad MxFer in place: no second copy, and updates no longer break it. Calmer Settings. Content Hub imports show what they are waiting on, with a bar as the files arrive, and skip Chrome&#x27;s helper when it isn&#x27;t answering. Rename folders now and Do it now answer straight away, with a Force button when they can&#x27;t yet. Before you start no longer comes back after each update.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.57.bmxupd" length="3082687" type="application/octet-stream" sparkle:edSignature="6hSULFMfi2X+m4YlOzETgOx5RFRnJhCH9F5wUD5sLCZzoUYKcMcR5Oi9VQpgU+bfzh/jrUHgYY8H+y1ksLZpCA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.56</title>
       <sparkle:version>0.3.56</sparkle:version>
       <description>Click Bad MxFer in the Dock to open it again (after Keep in Dock). Add several module files at once (drag them all onto the window, or pick several in Add module files); adding a module no longer gets stuck.</description>
