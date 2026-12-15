@@ -5,7 +5,7 @@
     <item>
       <title>Bad MxFer 0.3.58</title>
       <sparkle:version>0.3.58</sparkle:version>
-      <description>Friendlier first-run and drive screens (no more use at your own risk). Content Hub: when you are signed out it tells you, opens Content Hub and carries on once you have signed in.</description>
+      <description>Friendlier first-run and drive screens (no more use at your own risk).</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.58.bmxupd" length="3082661" type="application/octet-stream" sparkle:edSignature="u8rUiWlduBy0HgKR5HFVdVYJa7HV73iwoWO33+G5lUvR7Nm9TWjgGbBel41an4nMsOlHVElpXeTnsaPht+d2CA=="/>
     </item>
     <item>
