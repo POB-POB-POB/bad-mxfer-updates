@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.58</title>
+      <sparkle:version>0.3.58</sparkle:version>
+      <description>Friendlier first-run and drive screens (no more use at your own risk). Content Hub: when you are signed out it tells you, opens Content Hub and carries on once you have signed in.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.58.bmxupd" length="3082661" type="application/octet-stream" sparkle:edSignature="u8rUiWlduBy0HgKR5HFVdVYJa7HV73iwoWO33+G5lUvR7Nm9TWjgGbBel41an4nMsOlHVElpXeTnsaPht+d2CA=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.57</title>
       <sparkle:version>0.3.57</sparkle:version>
       <description>A kept Dock icon opens Bad MxFer in place: no second copy, and updates no longer break it. Calmer Settings. Content Hub imports show what they are waiting on, with a bar as the files arrive, and skip Chrome&#x27;s helper when it isn&#x27;t answering. Rename folders now and Do it now answer straight away, with a Force button when they can&#x27;t yet. Before you start no longer comes back after each update.</description>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.41</sparkle:version>
       <description>Importers you add show on the main window, each with an on/off switch and a settings button; their settings open under them in Settings &gt; Importers. An importer can declare its own settings (see the guide).</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.41.bmxupd" length="840436" type="application/octet-stream" sparkle:edSignature="9nfqrqM/FV0Bvf820xhfirHh75mN7F1MU6s6FMrtgpYyGs6bQm+P8jfSaKz7r4o3XWs9YY31po/iWHMrh5aMCw=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.38</title>
-      <sparkle:version>0.3.38</sparkle:version>
-      <description>A YouTube search link means its top result only; a whole playlist is never downloaded without asking (in a list of links it&#x27;s left out with a note). Pause and Stop work straight away while a list of links is being read. Job cards show the link&#x27;s name. Notifications show Bad MxFer&#x27;s own icon.</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.38.bmxupd" length="835461" type="application/octet-stream" sparkle:edSignature="EDLOzvXme0YtfmzUZSReYcz2b89Pj+xCeuCKK1YQhl1mSVixPCZBSTU5qaNEMy/PBgIuGobmI5eV0/iV9DSEAA=="/>
     </item>
   </channel>
 </rss>
