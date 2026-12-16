@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Attic Crawler</title>
+    <item>
+      <title>Attic Crawler 1.0.5</title>
+      <sparkle:version>1.0.5</sparkle:version>
+      <description>Remove any attic in Settings (and put it back); projects show up however an attic folder was added</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/attic-crawler/AtticCrawler-1.0.5.pobupd" length="244605" type="application/octet-stream" encrypted="1" sparkle:edSignature="IJHhsOQ8TC9Xlv0RumHeD8224xAeJ2fAQoUWlXT697rxsMGiyyyOW7/L+L4g7oS8yCR80XNu+pOxYY+YEdlJAQ=="/>
+    </item>
+  </channel>
+</rss>
