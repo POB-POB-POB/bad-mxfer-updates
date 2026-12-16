@@ -3,6 +3,13 @@
   <channel>
     <title>Attic Crawler</title>
     <item>
+      <title>Attic Crawler 1.0.7</title>
+      <sparkle:version>1.0.7</sparkle:version>
+      <description>One Settings button (licence and updates are inside it); loading shown as soon as you click a bin; the bin list stays put while the attic is read again</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/attic-crawler/AtticCrawler-1.0.7.pobupd" length="244950" type="application/octet-stream" encrypted="1" sparkle:edSignature="3A9ZH3y3LN9NYmMUmsrI3iJFa2wOnANe//zHAfWEJiX/EcgeIXK6Xm78W7DkUjHm35yTTf21gBr46V56244YAg=="/>
+    </item>
+    <item>
       <title>Attic Crawler 1.0.6</title>
       <sparkle:version>1.0.6</sparkle:version>
       <description>Moving dots while it reads the attic, timelines and versions</description>
