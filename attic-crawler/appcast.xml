@@ -3,6 +3,13 @@
   <channel>
     <title>Attic Crawler</title>
     <item>
+      <title>Attic Crawler 1.0.6</title>
+      <sparkle:version>1.0.6</sparkle:version>
+      <description>Moving dots while it reads the attic, timelines and versions</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/attic-crawler/AtticCrawler-1.0.6.pobupd" length="244728" type="application/octet-stream" encrypted="1" sparkle:edSignature="LEMl5lzIGLKvNuhhHh/B0YU2/LzIT6kFuF3OH0KTGcMReS9KhGerRSFm8LE6pP29ZQwWonqF3DGaFFnvXiMGAw=="/>
+    </item>
+    <item>
       <title>Attic Crawler 1.0.5</title>
       <sparkle:version>1.0.5</sparkle:version>
       <description>Remove any attic in Settings (and put it back); projects show up however an attic folder was added</description>
