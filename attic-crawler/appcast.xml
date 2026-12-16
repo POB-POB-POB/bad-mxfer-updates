@@ -3,6 +3,13 @@
   <channel>
     <title>Attic Crawler</title>
     <item>
+      <title>Attic Crawler 1.0.8</title>
+      <sparkle:version>1.0.8</sparkle:version>
+      <description>Shows who saved each version and who had the bin open, from Bin Snooper&#x27;s history (on Macs running Bin Snooper)</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/attic-crawler/AtticCrawler-1.0.8.pobupd" length="246536" type="application/octet-stream" encrypted="1" sparkle:edSignature="kLwI4K3V1QMIvz6dWmP9KHVsNTRY9E1RULKYHVWthaA8cpwiUAaKyliyG8MswFPz9YiaJtsDHc9ollvwgZf7Cg=="/>
+    </item>
+    <item>
       <title>Attic Crawler 1.0.7</title>
       <sparkle:version>1.0.7</sparkle:version>
       <description>One Settings button (licence and updates are inside it); loading shown as soon as you click a bin; the bin list stays put while the attic is read again</description>
