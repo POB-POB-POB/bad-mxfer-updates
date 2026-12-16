@@ -3,6 +3,13 @@
   <channel>
     <title>LineStringOuter</title>
     <item>
+      <title>LineStringOuter 1.0.6</title>
+      <sparkle:version>1.0.6</sparkle:version>
+      <description>New Takes tab: every take&#x27;s whole transcript, drag across words to make or place a line. In Not on a line, &#x27;It&#x27;s a line - LSO, find it&#x27; now sits on the second row with the other line buttons.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/linestringouter/LineStringOuter-1.0.6.pobupd" length="461028" type="application/octet-stream" encrypted="1" sparkle:edSignature="mpbAWHg9dkEuMwldHvarmH8Z2Y6pCn3RPOCX++GRtAt4stO0mJh2fcwx6olmvnyuy9NM9TNs+mhp8vM5MNZuBA=="/>
+    </item>
+    <item>
       <title>LineStringOuter 1.0.5</title>
       <sparkle:version>1.0.5</sparkle:version>
       <description>Anonymous usage counts once a week (version, days used, bins made), with a switch on the opening page to turn them off.</description>
