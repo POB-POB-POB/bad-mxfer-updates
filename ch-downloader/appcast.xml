@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CH Downloader</title>
+    <item>
+      <title>CH Downloader 2.0.6</title>
+      <sparkle:version>2.0.6</sparkle:version>
+      <description>Works whatever folder Aspera saves into: it follows Aspera&#x27;s own records of where each file went, and puts its link in that folder. Save changes bar that stays in view (and a folder that looks up fine is saved straight away). Finder buttons on Arrived. If Aspera asks where to save, it tells you what to do and asks again after 10 minutes. Plus 2.0.1-2.0.4: lighter look, Quit in the app menu, Mac name in emails.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.6.pobupd" length="179637" type="application/octet-stream" encrypted="1" sparkle:edSignature="z/LQhiBSIIxWJfHZWIL3zqz3u4/nJq+4UPjnYieYiSxO5UCiaFgExBNIW+iZQZ4VN4c/GBdfjd7xxm7wQWgaDA=="/>
+    </item>
+    <item>
+      <title>CH Downloader 2.0.5</title>
+      <sparkle:version>2.0.5</sparkle:version>
+      <description>Save changes bar that stays in view (and a folder that looks up fine is saved straight away). Finder buttons on Arrived. If Aspera asks where to save, it tells you what to do and asks again after 10 minutes. Plus 2.0.1-2.0.4: lighter look, Quit in the app menu, Mac name in emails.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.5.pobupd" length="178557" type="application/octet-stream" encrypted="1" sparkle:edSignature="jSagclYk4BFhHUrjs7j/F60wmuH/aVhAPsfBCCAbBc02GiOwEErg0ZQImxDHJ0CfclQlFBC9lXmUWd2IU1LtCA=="/>
+    </item>
+    <item>
+      <title>CH Downloader 2.0.4</title>
+      <sparkle:version>2.0.4</sparkle:version>
+      <description>Clearer email wording in Setup and the Checklist. Quit is in the app menu (Cmd-Q). Emails say which Mac they&#x27;re from. A lighter look and a tidier first screen.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.4.pobupd" length="177726" type="application/octet-stream" encrypted="1" sparkle:edSignature="R9YXaMVyyO6tNO5wh46g2UMl1WgCAfq/9yMxRgGFgMRhdAKi2cGAGKfOWlQo9AInuKQE3yZYJqrUHK8JOgZnAQ=="/>
+    </item>
+    <item>
+      <title>CH Downloader 2.0.3</title>
+      <sparkle:version>2.0.3</sparkle:version>
+      <description>Quit is now in the app menu too (Cmd-Q, with a check, since quitting stops downloading). Emails say which Mac they&#x27;re from. A lighter look and a tidier first screen.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.3.pobupd" length="177757" type="application/octet-stream" encrypted="1" sparkle:edSignature="eVZ3Fl0ulNo66kYHbESutn0DVy7ebX+im/wiegSbtwWGzV1Vf4d2wIiim+EXiKLh7qdh5ZyutnYswCeX7ifiDg=="/>
+    </item>
+    <item>
+      <title>CH Downloader 2.0.2</title>
+      <sparkle:version>2.0.2</sparkle:version>
+      <description>Emails now say which Mac they&#x27;re from, in the subject and on the first line. Also: a lighter look and a tidier first screen (2.0.1).</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.2.pobupd" length="177757" type="application/octet-stream" encrypted="1" sparkle:edSignature="S2Q0OzlAdS6MyEo9kJDDSOVT5EzTD1MDFecxRkz5l0FBWpgMToge6etlHoyO3EsH2xl9xBiskhWlsMHlaSaqBw=="/>
+    </item>
+    <item>
+      <title>CH Downloader 2.0.1</title>
+      <sparkle:version>2.0.1</sparkle:version>
+      <description>A lighter look, and a tidier first screen: a welcome with the steps until it&#x27;s set up. Fixes Setup showing through behind Status.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.1.pobupd" length="177448" type="application/octet-stream" encrypted="1" sparkle:edSignature="pXZjSn9ivcmWP962iyxeKXTy7v0Swllxr13UxkRY9Z4EhcU0vtzfm9auYJu20995OlgiLckwmdyax346oKZ8Dg=="/>
+    </item>
+  </channel>
+</rss>
