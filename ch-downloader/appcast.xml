@@ -3,6 +3,13 @@
   <channel>
     <title>CH Downloader</title>
     <item>
+      <title>CH Downloader 2.0.7</title>
+      <sparkle:version>2.0.7</sparkle:version>
+      <description>No emails unless an address is set (a blank address used to go to the app&#x27;s maker). A pop-up with a button to Full Disk Access when macOS blocks it. Never asks about your Documents folder. Works whatever folder Aspera saves into: it follows Aspera&#x27;s own records of where each file went, and puts its link in that folder. Save changes bar that stays in view (and a folder that looks up fine is saved straight away). Finder buttons on Arrived. If Aspera asks where to save, it tells you what to do and asks again after 10 minutes. Plus 2.0.1-2.0.4: lighter look, Quit in the app menu, Mac name in emails.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.7.pobupd" length="180301" type="application/octet-stream" encrypted="1" sparkle:edSignature="o6WPsJppXfOXrdAA29Qa7txpjMjTesA8SlcHtvw5+xkaLbDQaw/S4Mq9wVntroyb47RYUjVsn+uYGaYZ04DvBA=="/>
+    </item>
+    <item>
       <title>CH Downloader 2.0.6</title>
       <sparkle:version>2.0.6</sparkle:version>
       <description>Works whatever folder Aspera saves into: it follows Aspera&#x27;s own records of where each file went, and puts its link in that folder. Save changes bar that stays in view (and a folder that looks up fine is saved straight away). Finder buttons on Arrived. If Aspera asks where to save, it tells you what to do and asks again after 10 minutes. Plus 2.0.1-2.0.4: lighter look, Quit in the app menu, Mac name in emails.</description>
