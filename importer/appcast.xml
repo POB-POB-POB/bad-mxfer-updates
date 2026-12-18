@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.60</title>
+      <sparkle:version>0.3.60</sparkle:version>
+      <description>The queue now shows everything that&#x27;s waiting (including while paused, and files in the watch folder) and what each one will come in as: type, format and folder name. You can take waiting items out one by one, or clear them all while paused. Universal mode&#x27;s folder and file settings are back on the main window and in Settings.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.60.bmxupd" length="3113276" type="application/octet-stream" sparkle:edSignature="UpQXIn5refysrllHf8Jm74hhOujfgy/FYWFErejVdRWUjuPlB9+1fPImd80s2ch4BXju4hRctoGjLbEoY/XXDQ=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.59</title>
       <sparkle:version>0.3.59</sparkle:version>
       <description>Much lighter on network drives: Bad MxFer no longer checks your media and bin folders every second while it sits in the menu bar, and never leaves its small check files behind.</description>
@@ -11,7 +17,7 @@
     <item>
       <title>Bad MxFer 0.3.58</title>
       <sparkle:version>0.3.58</sparkle:version>
-      <description>Friendlier first-run and drive screens (no more use at your own risk).</description>
+      <description>Friendlier first-run and drive screens (no more use at your own risk). Content Hub: when you are signed out it tells you, opens Content Hub and carries on once you have signed in.</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.58.bmxupd" length="3082661" type="application/octet-stream" sparkle:edSignature="u8rUiWlduBy0HgKR5HFVdVYJa7HV73iwoWO33+G5lUvR7Nm9TWjgGbBel41an4nMsOlHVElpXeTnsaPht+d2CA=="/>
     </item>
     <item>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.43</sparkle:version>
       <description>Your own videos with no tags (leaders, VFX shots and so on) keep their file names: no more &#x27;01 ... - Unknown&#x27;. Their bin is named after the folder you dropped, or what the file names share (e.g. LEADER_FAL_301r1), instead of &#x27;Music &lt;date&gt;&#x27;, and their media folder has no &#x27;Unknown&#x27;. They stay off the music list. New in Out &gt; Bins: a Video folder for those bins (blank = same as music).</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.43.bmxupd" length="842114" type="application/octet-stream" sparkle:edSignature="9OLtsHDUYr3zCv15bBi6Ri3bVf3xfV6xgo12dRttEaBW79mM+OnnRELUTkA5wKX0F8dEOXrU5XjPmVt8qCVqBA=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.42</title>
-      <sparkle:version>0.3.42</sparkle:version>
-      <description>At login Bad MxFer is just its menu bar icon: the window only opens when you open it.</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.42.bmxupd" length="841176" type="application/octet-stream" sparkle:edSignature="wItGfJ1hjpuHf3lGCU+gZuLyJ8iD2QoqS72tZ2Z0c3kewr2mD7IHxarzylYjRgCS/JpzzrGjtzcIbuJx8TnKAA=="/>
     </item>
   </channel>
 </rss>
