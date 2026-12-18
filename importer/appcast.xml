@@ -3,6 +3,12 @@
   <channel>
     <title>Bad MxFer</title>
     <item>
+      <title>Bad MxFer 0.3.59</title>
+      <sparkle:version>0.3.59</sparkle:version>
+      <description>Much lighter on network drives: Bad MxFer no longer checks your media and bin folders every second while it sits in the menu bar, and never leaves its small check files behind.</description>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.59.bmxupd" length="3110397" type="application/octet-stream" sparkle:edSignature="YHx1x3/mpjX0V0yCP0x54ILfAxwbEgmhq3UXWdXtjG9XT1zA2TV7HCsUKX7aNGpKGKNVmPz09OqGtv4XT3tlBg=="/>
+    </item>
+    <item>
       <title>Bad MxFer 0.3.58</title>
       <sparkle:version>0.3.58</sparkle:version>
       <description>Friendlier first-run and drive screens (no more use at your own risk).</description>
@@ -55,12 +61,6 @@
       <sparkle:version>0.3.42</sparkle:version>
       <description>At login Bad MxFer is just its menu bar icon: the window only opens when you open it.</description>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.42.bmxupd" length="841176" type="application/octet-stream" sparkle:edSignature="wItGfJ1hjpuHf3lGCU+gZuLyJ8iD2QoqS72tZ2Z0c3kewr2mD7IHxarzylYjRgCS/JpzzrGjtzcIbuJx8TnKAA=="/>
-    </item>
-    <item>
-      <title>Bad MxFer 0.3.41</title>
-      <sparkle:version>0.3.41</sparkle:version>
-      <description>Importers you add show on the main window, each with an on/off switch and a settings button; their settings open under them in Settings &gt; Importers. An importer can declare its own settings (see the guide).</description>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/importer/BadMxFer-Importer-0.3.41.bmxupd" length="840436" type="application/octet-stream" sparkle:edSignature="9nfqrqM/FV0Bvf820xhfirHh75mN7F1MU6s6FMrtgpYyGs6bQm+P8jfSaKz7r4o3XWs9YY31po/iWHMrh5aMCw=="/>
     </item>
   </channel>
 </rss>
