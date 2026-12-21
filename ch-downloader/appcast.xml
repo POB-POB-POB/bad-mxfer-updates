@@ -3,6 +3,13 @@
   <channel>
     <title>CH Downloader</title>
     <item>
+      <title>CH Downloader 2.1.3</title>
+      <sparkle:version>2.1.3</sparkle:version>
+      <description>No daily email on days when nothing arrived and nothing is wrong. 2.1.2: The daily email lists the folders that arrived (with file counts and sizes) instead of every file. 2.1.1: Pause now really stops Aspera Connect too (the Chrome helper 1.3 needs reloading once in chrome://extensions). Files that Cinelab moves to another folder on Content Hub are recognised by name and size and not downloaded again. Earlier: Pause now really pauses: it also stops CH Downloader&#x27;s own transfers in Aspera Connect, and Resume carries on where each file got to. Bigger Pause button. Also: stops asking Aspera again for files that are just waiting their turn in a batch (that piled extra transfers onto busy storage): only when nothing in the batch has moved for 30 minutes. Fixes &quot;couldn&#x27;t start&quot; after an update or a quit-and-reopen: the engine now stops with the app, and a new one clears any engine left running. Also: no emails unless an address is set (a blank address used to go to the app&#x27;s maker). A pop-up with a button to Full Disk Access when macOS blocks it. Never asks about your Documents folder. Works whatever folder Aspera saves into: it follows Aspera&#x27;s own records of where each file went, and puts its link in that folder. Save changes bar that stays in view (and a folder that looks up fine is saved straight away). Finder buttons on Arrived. If Aspera asks where to save, it tells you what to do and asks again after 10 minutes. Plus 2.0.1-2.0.4: lighter look, Quit in the app menu, Mac name in emails.</description>
+      <minKit>2</minKit>
+      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.1.3.pobupd" length="183261" type="application/octet-stream" encrypted="1" sparkle:edSignature="5Nhh6KtNBR/eVOEqlc6qGapo5+c/PWsKPO2hafEZHED5GeXo/7e4e5GMupf5Va2GcNBd7KIhCFfs5gg0xywCBQ=="/>
+    </item>
+    <item>
       <title>CH Downloader 2.1.2</title>
       <sparkle:version>2.1.2</sparkle:version>
       <description>The daily email now lists the folders that arrived (with file counts and sizes) instead of every file. 2.1.1: Pause now really stops Aspera Connect too (the Chrome helper 1.3 needs reloading once in chrome://extensions). Files that Cinelab moves to another folder on Content Hub are recognised by name and size and not downloaded again. Earlier: Pause now really pauses: it also stops CH Downloader&#x27;s own transfers in Aspera Connect, and Resume carries on where each file got to. Bigger Pause button. Also: stops asking Aspera again for files that are just waiting their turn in a batch (that piled extra transfers onto busy storage): only when nothing in the batch has moved for 30 minutes. Fixes &quot;couldn&#x27;t start&quot; after an update or a quit-and-reopen: the engine now stops with the app, and a new one clears any engine left running. Also: no emails unless an address is set (a blank address used to go to the app&#x27;s maker). A pop-up with a button to Full Disk Access when macOS blocks it. Never asks about your Documents folder. Works whatever folder Aspera saves into: it follows Aspera&#x27;s own records of where each file went, and puts its link in that folder. Save changes bar that stays in view (and a folder that looks up fine is saved straight away). Finder buttons on Arrived. If Aspera asks where to save, it tells you what to do and asks again after 10 minutes. Plus 2.0.1-2.0.4: lighter look, Quit in the app menu, Mac name in emails.</description>
@@ -64,13 +71,6 @@
       <description>Clearer email wording in Setup and the Checklist. Quit is in the app menu (Cmd-Q). Emails say which Mac they&#x27;re from. A lighter look and a tidier first screen.</description>
       <minKit>2</minKit>
       <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.4.pobupd" length="177726" type="application/octet-stream" encrypted="1" sparkle:edSignature="R9YXaMVyyO6tNO5wh46g2UMl1WgCAfq/9yMxRgGFgMRhdAKi2cGAGKfOWlQo9AInuKQE3yZYJqrUHK8JOgZnAQ=="/>
-    </item>
-    <item>
-      <title>CH Downloader 2.0.3</title>
-      <sparkle:version>2.0.3</sparkle:version>
-      <description>Quit is now in the app menu too (Cmd-Q, with a check, since quitting stops downloading). Emails say which Mac they&#x27;re from. A lighter look and a tidier first screen.</description>
-      <minKit>2</minKit>
-      <enclosure url="https://raw.githubusercontent.com/POB-POB-POB/bad-mxfer-updates/main/ch-downloader/CHDownloader-2.0.3.pobupd" length="177757" type="application/octet-stream" encrypted="1" sparkle:edSignature="eVZ3Fl0ulNo66kYHbESutn0DVy7ebX+im/wiegSbtwWGzV1Vf4d2wIiim+EXiKLh7qdh5ZyutnYswCeX7ifiDg=="/>
     </item>
   </channel>
 </rss>
